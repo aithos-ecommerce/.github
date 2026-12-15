@@ -15,6 +15,7 @@ whether the store lets AI user agents in. The same public grid is applied to eve
 | Methodology (grid v2, CC BY 4.0) | [agentcommerceratings.com/methodology](https://agentcommerceratings.com/methodology/) |
 | Data (CC BY 4.0) | [agentcommerceratings.com/data/shops.json](https://agentcommerceratings.com/data/shops.json) |
 | Open-source engine | [acr-scanner](https://github.com/aithos-ecommerce/acr-scanner) · `pip install acr-scanner` |
+| GitHub Action | [Agent Commerce Readiness Check](https://github.com/marketplace/actions/agent-commerce-readiness-check) on the Marketplace · [source](https://github.com/aithos-ecommerce/agent-readiness-check) |
 
 ## How to check us
 
